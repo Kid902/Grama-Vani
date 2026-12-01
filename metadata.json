@@ -1,0 +1,6 @@
+{
+  "name": "Grama-Vani",
+  "description": "Voice-first AI Public Grievance (CPGRAMS) and Right to Information (RTI) filing assistant for Indian citizens with Hindi, Kannada, and Marathi support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
